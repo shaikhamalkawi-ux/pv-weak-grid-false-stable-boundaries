@@ -1,6 +1,6 @@
 # PV weak-grid stability-boundary research — public computational source
 
-Associated manuscript (not yet published): **Stability Decision Reliability in Grid-Connected PV Systems: Matrix Certificates, Model Reduction, and Energy-Accounting Diagnostics**.
+Associated manuscript (not yet published): **Reliable Stability Decisions in Grid-Connected PV Systems: Filter-Energy Accounting and Exact Symmetry-Based Spectral Reduction**.
 
 This public source selection contains the bounded Python DCO-switching code and frozen inputs for the selected A6 point, plus the fixed 89-case validation ledger and a portable Python script that replays the published descriptive profile-cluster bootstrap. Source files that were copied from the retained scientific staging archive are byte-identical unless explicitly identified as new public documentation or wrapper code.
 
@@ -8,6 +8,7 @@ This public source selection contains the bounded Python DCO-switching code and 
 
 - [Energy-accounting calculator](https://shaikhamalkawi-ux.github.io/pv-weak-grid-false-stable-boundaries/)
 - [SCR decision auditor](https://shaikhamalkawi-ux.github.io/pv-weak-grid-false-stable-boundaries/decision-auditor.html)
+- [Exact-orbit route planner](https://shaikhamalkawi-ux.github.io/pv-weak-grid-false-stable-boundaries/orbit-planner.html) — structural grouping and evaluator input export; no browser eigenvalue computation.
 
 The browser tools evaluate declared stored-pencil decisions or user-supplied matched reference thresholds. They do not independently simulate or certify an arbitrary electrical plant. This public release does not contain the author-controlled later numerical re-evaluation kit.
 
